@@ -1,0 +1,16 @@
+# depslib dependency file v1.0
+1761754286 source:c:\users\danpi\desktop\projekt kopia zapasowa\main.cpp
+	<iostream>
+	<fstream>
+	<cstdlib>
+	<ctime>
+	<windows.h>
+	<stdlib.h>
+
+1763997574 source:c:\users\danpi\desktop\projekt main i think\main.cpp
+	<iostream>
+	<fstream>
+	<cstdlib>
+	<ctime>
+	<windows.h>
+
