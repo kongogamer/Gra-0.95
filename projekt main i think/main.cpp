@@ -208,7 +208,8 @@ LAS:
     cout << "Twoje HP: " << HP << "\nHP Goblina: " << HPwroga << "\n";
     cout << "\nWybierz akcje:\n";
     cout << "1. Atak fizyczny\n";
-    if (MP > 0) cout << "2. Uzyj magii (" << MP << "-Twoja mana)\n";
+    cout << "2. Atak desperacki\n";
+    if (MP > 0) cout << "3. Uzyj magii (" << MP << "-Twoja mana)\n";
     cout << "Wybor: ";
     cin >> wyborruchu;
 
@@ -225,7 +226,21 @@ LAS:
         if (wyborruchu == 1) {
             obrazeniaGracza = rand() % (STR / 2 + 5) + 1;
         }
-        else if (wyborruchu == 2 && MP > 0) {
+        else if (wyborruchu == 2) {
+                system("CLS");
+            cout << "Probujesz DESPERACKIEGO ATAKU!\n";
+            int trafienie = rand() % 100;
+
+            if (trafienie < 35) {
+            obrazeniaGracza = (rand() % (STR + 5) + 3) * 3;
+            cout << ">>> DESPERACKI ATAK TRAFIA! <<<\n";
+            }
+            else {
+            cout << "!!! Pudlo! Tracisz ture !!!\n";
+            obrazeniaGracza = 0;
+    }
+}
+        else if (wyborruchu == 3 && MP > 0) {
             int kosztMany = 5;
             if (MP >= kosztMany) {
                 obrazeniaGracza = rand() % (MP + 10) + 5;
@@ -571,7 +586,8 @@ PIWNICA:
     cout << "Twoje HP: " << HP << "\nHP Mimika: " << HPwroga << "\n";
     cout << "\nWybierz akcje:\n";
     cout << "1. Atak fizyczny\n";
-    if (MP > 0) cout << "2. Uzyj magii (" << MP << "-Twoja mana)\n";
+    cout << "2. Atak desperacki\n";
+    if (MP > 0) cout << "3. Uzyj magii (" << MP << "-Twoja mana)\n";
     cout << "Wybor: ";
     cin >> wyborruchu;
 
@@ -588,7 +604,21 @@ PIWNICA:
         if (wyborruchu == 1) {
             obrazeniaGracza = rand() % (STR / 2 + 5) + 1;
         }
-        else if (wyborruchu == 2 && MP > 0) {
+        else if (wyborruchu == 2) {
+                system("CLS");
+            cout << "Probujesz DESPERACKIEGO ATAKU!\n";
+            int trafienie = rand() % 100;
+
+            if (trafienie < 35) {
+            obrazeniaGracza = (rand() % (STR + 5) + 3) * 3;
+            cout << ">>> DESPERACKI ATAK TRAFIA! <<<\n";
+            }
+            else {
+            cout << "!!! Pudlo! Tracisz ture !!!\n";
+            obrazeniaGracza = 0;
+    }
+}
+        else if (wyborruchu == 3 && MP > 0) {
             int kosztMany = 5;
             if (MP >= kosztMany) {
                 obrazeniaGracza = rand() % (MP + 10) + 5;
@@ -691,7 +721,8 @@ PIWNICA:
     cout << "Twoje HP: " << HP << "\nHP Mimika: " << HPwroga << "\n";
     cout << "\nWybierz akcje:\n";
     cout << "1. Atak fizyczny\n";
-    if (MP > 0) cout << "2. Uzyj magii (" << MP << "-Twoja mana)\n";
+    cout << "2. Atak desperacki\n";
+    if (MP > 0) cout << "3. Uzyj magii (" << MP << "-Twoja mana)\n";
     cout << "Wybor: ";
     cin >> wyborruchu;
 
@@ -708,7 +739,21 @@ PIWNICA:
         if (wyborruchu == 1) {
             obrazeniaGracza = rand() % (STR / 2 + 5) + 1;
         }
-        else if (wyborruchu == 2 && MP > 0) {
+        else if (wyborruchu == 2) {
+                system("CLS");
+            cout << "Probujesz DESPERACKIEGO ATAKU!\n";
+            int trafienie = rand() % 100;
+
+            if (trafienie < 35) {
+            obrazeniaGracza = (rand() % (STR + 5) + 3) * 3;
+            cout << ">>> DESPERACKI ATAK TRAFIA! <<<\n";
+            }
+            else {
+            cout << "!!! Pudlo! Tracisz ture !!!\n";
+            obrazeniaGracza = 0;
+    }
+}
+        else if (wyborruchu == 3 && MP > 0) {
             int kosztMany = 5;
             if (MP >= kosztMany) {
                 obrazeniaGracza = rand() % (MP + 10) + 5;
@@ -1039,7 +1084,8 @@ else if (wyborKrab == 3) {
             cout << "\n=== WALKA Z KRABEM ===\n";
             cout << "Twoje HP: " << HP << "\nHP Kraba: " << HPwroga << "\n";
             cout << "1. Atak fizyczny\n";
-            if (MP > 0) cout << "2. Uzyj magii\n (" << MP << "-Twoja mana)\n";
+            cout << "2. Atak desperacki\n";
+            if (MP > 0) cout << "3. Uzyj ataku magicznego\n (" << MP << "-Twoja mana)\n";
             cout << "Wybor: ";
             cin >> wyborruchu;
 
@@ -1051,7 +1097,21 @@ else if (wyborKrab == 3) {
                 system("CLS");
                 dmg = rand() % (STR + 5) + 3;
             }
-            else if (wyborruchu == 2 && MP > 0) {
+            else if (wyborruchu == 2) {
+                system("CLS");
+            cout << "Probujesz DESPERACKIEGO ATAKU!\n";
+            int trafienie = rand() % 100;
+
+            if (trafienie < 35) {
+            dmg = (rand() % (STR + 5) + 3) * 3;
+            cout << ">>> DESPERACKI ATAK TRAFIA! <<<\n";
+            }
+            else {
+            cout << "!!! Pudlo! Tracisz ture !!!\n";
+            dmg = 0;
+    }
+}
+            else if (wyborruchu == 3 && MP > 0) {
                 system("CLS");
                 if (MP >= 5) {
                     dmg = rand() % (MP + 10) + 5;
@@ -1339,7 +1399,7 @@ PIRAMIDA2:
         Sleep(2000);
         system("CLS");
 WAZWALKA:
-         // ======================= WALKA Z KRABEM ===========================
+         // ======================= WALKA Z WEZEM ===========================
          {
         cout << "Na twojej drodze staje waz!" << endl;
         string wrog = "WAZ";
@@ -1370,7 +1430,8 @@ WAZWALKA:
             cout << "\n=== WALKA Z WEZEM ===\n";
             cout << "Twoje HP: " << HP << "\nHP Weza: " << HPwroga << "\n";
             cout << "1. Atak fizyczny\n";
-            if (MP > 0) cout << "2. Uzyj magii\n (" << MP << "-Twoja mana)\n";
+            cout << "2. Atak desperacki\n";
+            if (MP > 0) cout << "3. Uzyj magii\n (" << MP << "-Twoja mana)\n";
             cout << "Wybor: ";
             cin >> wyborruchu;
 
@@ -1382,7 +1443,21 @@ WAZWALKA:
                 system("CLS");
                 dmg = rand() % (STR + 5) + 3;
             }
-            else if (wyborruchu == 2 && MP > 0) {
+            else if (wyborruchu == 2) {
+                system("CLS");
+            cout << "Probujesz DESPERACKIEGO ATAKU!\n";
+            int trafienie = rand() % 100;
+
+            if (trafienie < 35) {
+            dmg = (rand() % (STR + 5) + 3) * 3;
+            cout << ">>> DESPERACKI ATAK TRAFIA! <<<\n";
+            }
+            else {
+            cout << "!!! Pudlo! Tracisz ture !!!\n";
+            dmg = 0;
+    }
+}
+            else if (wyborruchu == 3 && MP > 0) {
                 system("CLS");
                 if (MP >= 5) {
                     dmg = rand() % (MP + 10) + 5;
@@ -1423,6 +1498,7 @@ WAZWALKA:
             cout << "\n*** AWANS NA KOLEJNY POZIOM " << LVL << "! ***\n";
         }
         Sleep(5000);
+        system("CLS");
         goto ZLYENDING;
     }
 
@@ -1575,21 +1651,21 @@ SWIATYNIA2:
 )";
     Sleep(1000);
     cout << "???: Nazywam sie Rohan" << endl;
-    Sleep(1000);
+    Sleep(2000);
     cout << "Rohan: Ten portal to przejscie do swiata w ktorym znajduje sie tyran o nazwie Akira" << endl;
-    Sleep(1000);
+    Sleep(2000);
     cout << "Rohan: Nagle sie on pojawil i razem ze swoimi potworami przejeli wszystko" << endl;
-    Sleep(1000);
+    Sleep(2000);
     cout << "Rohan: Od tego czasu jego podwladni zabijaja i ograbuja niewinnych ludzi" << endl;
-    Sleep(1000);
+    Sleep(2000);
     cout << "Rohan: Mowie ci to bo wiem ze to przeznaczenie cie tu sprowadzilo" << endl;
-    Sleep(1000);
+    Sleep(2000);
     cout << "Rohan: Mimo wszystko ci straznicy portalu sa przekupni" << endl;
-    Sleep(1000);
+    Sleep(2000);
     cout << "Rohan: Masz odemnie 10 zlotych pieniazkow" << endl;
-    Sleep(1000);
+    Sleep(2000);
     cout << "Powinno wystarczyc" << endl;
-    Sleep(1000);
+    Sleep(2000);
     cout << "Rohan: Jeszcze na droge do pokonania zlego Akiry masz odemnie ziola wzmacniajace" << endl;
     HP += 10;
     STR += 5;
@@ -1619,20 +1695,172 @@ AKIRALAND:
     Sleep(1000);
     cout << "Mieszasz sie w tlum i idziesz do palacu" << endl;
     Sleep(1000);
-    // dalej fabula
+    cout << "W srodku zastajesz AKIRE!!!" << endl;
+    Sleep(3000);
+    system("CLS");
+AKIRADIALOG:
+    cout << R"(
+   ,    ,    /\   /\
+  /( /\ )\  _\ \_/ /_
+  |\_||_/| < \_   _/ >
+  \______/  \|0   0|/
+    _\/_   _(_  ^  _)_
+   ( () ) /`\|V"""V|/`\
+     {}   \  \_____/  /
+     ()   /\   |||   /\
+     {}  /  \_/\=/\_/  \
+)";
+    cout << "AKIRA: O a kogo my tu mamy" << endl;
+    Sleep(1000);
+    cout << "Slyszalem od moich podwladnych ze jestes tu by mnie pokonac" << endl;
+    Sleep(1000);
+    cout << "Jesli chcesz zawalczyc..." << endl;
+    Sleep(1000);
+    cout << "TO NIECH CI BEDZIE!" << endl;
+    Sleep(3000);
+    system("CLS");
+AKIRAWALKA:
+    {
+    cout << "Na twojej drodze staje AKIRA!" << endl;
+        string wrog = "AKIRA";
+        int HPwroga = 55 + LVL * 4;
+        int STRwroga = 18 + LVL * 2;
+        Sleep(2000);
+        system("CLS");
+        cout << "!!! AKIRA ATAKUJE !!!\n";
+        cout << R"(
+   ,    ,    /\   /\
+  /( /\ )\  _\ \_/ /_
+  |\_||_/| < \_   _/ >
+  \______/  \|0   0|/
+    _\/_   _(_  ^  _)_
+   ( () ) /`\|V"""V|/`\
+     {}   \  \_____/  /
+     ()   /\   |||   /\
+     {}  /  \_/\=/\_/  \
+        )";
 
+        while (HP > 0 && HPwroga > 0) {
+
+            cout << "\n=== WALKA Z AKIRA ===\n";
+            cout << "Twoje HP: " << HP << "\nHP Akiry: " << HPwroga << "\n";
+            cout << "1. Atak fizyczny\n";
+            cout << "2. Atak desperacki\n";
+            if (MP > 0) cout << "3. Uzyj magii\n (" << MP << "-Twoja mana)\n";
+            cout << "Wybor: ";
+            cin >> wyborruchu;
+
+            int dmg = 0;
+
+
+            // --- atak gracza ---
+            if (wyborruchu == 1) {
+                system("CLS");
+                dmg = rand() % (STR + 5) + 3;
+            }
+            else if (wyborruchu == 2) {
+                system("CLS");
+            cout << "Probujesz DESPERACKIEGO ATAKU!\n";
+            int trafienie = rand() % 100;
+
+            if (trafienie < 35) {
+            dmg = (rand() % (STR + 5) + 3) * 3;
+            cout << ">>> DESPERACKI ATAK TRAFIA! <<<\n";
+            }
+            else {
+            cout << "!!! Pudlo! Tracisz ture !!!\n";
+            dmg = 0;
+    }
+}
+            else if (wyborruchu == 3 && MP > 0) {
+                system("CLS");
+                if (MP >= 5) {
+                    dmg = rand() % (MP + 10) + 5;
+                    MP -= 5;
+                } else {
+                    cout << "Brak many! Wykonujesz zwykly atak.\n";
+                    dmg = rand() % (STR + 5) + 3;
+                }
+            }
+            else {
+                cout << "Zly wybor! Tracisz ture.\n";
+                dmg = 0;
+            }
+
+            // --- SZANSA NA TRAFIENIE KRYTYCZNE ---
+        int szansaKryta = rand() % 100;
+        if (szansaKryta < DEX / 3) {
+            dmg *= 2;
+            cout << "!!! AKIRA TRAFIONY KRYTYCZNIE !!!\n";
+        }
+
+            cout << "Zadajesz " << dmg << " obrazen!\n";
+            HPwroga -= dmg;
+
+            if (HPwroga <= 0) {
+        cout << wrog << " zostal pokonany!\n";
+        int expGain = rand() % 300 + 200;
+        cout << "Zdobywasz " << expGain << " EXP!\n";
+        EXP += expGain;
+
+        if (EXP >= 1000) {
+            LVL++;
+            EXP = 0;
+            HP += rand() % 3 + 1;
+            STR += rand() % 3 + 1;
+            DEX += rand() % 3 + 1;
+            if (klasa == "Mag") MP += rand() % 5 + 3;
+            cout << "\n*** AWANS NA KOLEJNY POZIOM " << LVL << "! ***\n";
+        }
+        Sleep(5000);
+        goto DOBRYENDING;
+    }
+
+    // --- Regeneracja many ---
+    if (klasa == "Mag" && MP < 100) {
+        int regen = rand() % 2 + 1;
+        MP += regen;
+        if (MP > 100) MP = 100;
+        cout << "(Regenerujesz powoli " << regen << " MP, teraz masz " << MP << " MP)\n";
+    }
+            // --- atak kraba ---
+            int szansaUniku = rand() % 100;
+    if (szansaUniku < DEX / 2) {
+        cout << imie << " unika ataku przeciwnika!\n";
+    } else {
+        int dmgK = rand() % STRwroga + 3;
+        cout << wrog << " kontratakuje i zadaje " << dmgK << " obrazen!\n";
+        HP -= dmgK;
+    }
+
+
+            if (HP <= 0) {
+    if (oneUps > 0) {
+        cout << "\n!!! " << imie << " upada... ale ONE UP przywraca go do zycia! !!!\n";
+        oneUps--;
+        HP = 50;
+        Sleep(2000);
+        cout << imie << " wstaje i kontynuuje walke!\n";
+    } else {
+        cout << "\nZostales zabity przez AKIRE...\nKONIEC GRY\n";
+        Sleep(5000);
+        return 0;
+    }
+   }
+        }
+    }
 ZLYENDING:
     SetConsoleTextAttribute(hOut, FOREGROUND_RED | FOREGROUND_GREEN | FOREGROUND_INTENSITY);
     cout << "Po wygranej potyczce z wezem ten postanawia ci powiedziec wszystko co wie" << endl;
     Sleep(3000);
     cout << "WAZ: Ta piramida to od zawsze byla pulapka... " << endl;
-    Sleep(1000);
+    Sleep(2000);
     cout << "WAZ: Wejscie zawsze wydaje sie otwarte tym z zewnatrz..." << endl;
-    Sleep(1000);
-    cout << "A potem magicznie sie zamyka..." << endl;
-    Sleep(1000);
+    Sleep(2000);
+    cout << "WAZ: A potem magicznie sie zamyka..." << endl;
+    Sleep(2000);
     cout << "WAZ: Lecz jak kazdy inny tu uwieziony..." << endl;
-    Sleep(1000);
+    Sleep(2000);
     cout << "WAZ: My tez jestesmy tu uwiezieni..." << endl;
     Sleep(5000);
     system("CLS");
@@ -1644,9 +1872,22 @@ ZLYENDING:
     goto OUTRO;
 DOBRYENDING:
     SetConsoleTextAttribute(hOut, FOREGROUND_RED | FOREGROUND_GREEN | FOREGROUND_INTENSITY);
+    cout << "Pokonales AKIRE" << endl;
+    Sleep(1000);
+    cout << "Slawa jest twoja" << endl;
+    Sleep(1000);
+    cout << "Mieszkancy ci dziekuja za ratunek od tyrana" << endl;
+    Sleep(1000);
+    cout << "Potwory znikaja z swiata..." << endl;
+    Sleep(1000);
+    cout << "Wracasz do swojej wioski by wiesc sobie spokojne zycie..." << endl;
+    Sleep(4000);
+    cout << "\n============================================\n";
+    cout << "              KONIEC PRZYGODY\n";
+    cout << "============================================\n\n";
     cout << "Dobre zakonczenie" << endl;
-    Sleep(20000);
-    goto OUTRO;
+    Sleep(2500);
+    system("CLS");
 OUTRO:
     cout << "Dziekuje za granie!" << endl;
     cout << R"(
